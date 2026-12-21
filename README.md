@@ -31,20 +31,24 @@ Given only past readings, how well can we forecast the coming week's PM2.5 in Hy
 ## Results
 
 --- 7-day blind forecast leaderboard (28 days) ---
-                            Model       Type  MAE (µg/m³)  RMSE (µg/m³)
-1  RF + Isolation Forest cleaning         ML         4.79          5.64
-2                   Random Forest         ML         4.92          5.75
-3          Window Average (7-day)   Baseline         5.10          6.20
-4         SARIMA (1,1,1)(1,1,1,7)  Classical         5.85          7.37
-5                   ARIMA (2,1,2)  Classical         6.14          7.63
-6         Prophet (+ IN holidays)    Prophet         7.42          8.17
-7                Naive (last day)   Baseline         7.18          8.20
-8      Seasonal Naive (last week)   Baseline         7.26          8.21
-9                Historic Average   Baseline        28.07         28.49
+_________________________________________________________________________________
+  |              Model              |   Type     | MAE (µg/m³) |  RMSE (µg/m³)  |
+--|---------------------------------|------------|-------------|----------------|
+1 | RF + Isolation Forest cleaning  |     ML     |     4.79    |      5.64      |
+2 |                 Random Forest   |     ML     |     4.92    |      5.75      |
+3 |         Window Average (7-day)  |  Baseline  |     5.10    |      6.20      |
+4 |        SARIMA (1,1,1)(1,1,1,7)  | Classical  |     5.85    |      7.37      |
+5 |                  ARIMA (2,1,2)  | Classical  |     6.14    |      7.63      |
+6 |        Prophet (+ IN holidays)  |  Prophet   |     7.42    |      8.17      |
+7 |              Naive (last day)   |  Baseline  |     7.18    |      8.20      |
+8 |     Seasonal Naive (last week)  |  Baseline  |     7.26    |      8.21      |
+9 |              Historic Average   |  Baseline  |     28.07   |      28.49     |
+---------------------------------------------------------------------------------
 
 Best model     : RF + Isolation Forest cleaning (RMSE 5.64)
 Best baseline  : Window Average (7-day) (RMSE 6.20)
 Improvement over the best baseline: 9.0% in RMSE
+
 
 <Figure size 1300x550 with 1 Axes><img width="1289" height="539" alt="image" src="https://github.com/user-attachments/assets/c099c0ff-1f98-4c00-b2f9-6d64ea42707b" />
 
